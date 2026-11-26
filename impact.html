@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoPulse Waste Solutions | Smart & Sustainable Waste Management</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-recycle"></i>
+                <span>Eco<strong>Pulse</strong></span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="process.html">How It Works</a>
+                <a href="impact.html">Our Impact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#pickup" class="btn btn-primary">Schedule Pickup</a>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Impact Stats Banner -->
+    <section id="impact" class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-box">
+                <h3>25,000+</h3>
+                <p>Households Served</p>
+            </div>
+            <div class="stat-box">
+                <h3>92%</h3>
+                <p>Materials Recycled</p>
+            </div>
+            <div class="stat-box">
+                <h3>480+</h3>
+                <p>Corporate Partners</p>
+            </div>
+            <div class="stat-box">
+                <h3>100%</h3>
+                <p>Eco-Certified Disposal</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Booking / Contact Section -->
+    <section id="pickup" class="booking">
+        <div class="container booking-wrapper">
+            <div class="booking-info">
+                <span class="subtitle">READY TO START?</span>
+                <h2>Schedule Your Waste Pickup Today</h2>
+                <p>Fill out the form to book a one-time haul or set up a recurring collection plan. Our dispatch team confirms within 30 minutes.</p>
+                <ul class="contact-details">
+                    <li><i class="fa-solid fa-phone"></i> +256 781301219</li>
+                    <li><i class="fa-solid fa-envelope"></i> arlettemunga4@gmail.com</li>
+                    <li><i class="fa-solid fa-location-dot"></i> Plot 42, Industrial Area, Kampala</li>
+                </ul>
+            </div>
+
+            <form class="booking-form" action="#" method="POST">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name / Business</label>
+                        <input type="text" id="name" placeholder="e.g. Sarah Namukasa" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="e.g. +256 772 000 000" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="waste-type">Waste Category</label>
+                        <select id="waste-type" required>
+                            <option value="">Select category...</option>
+                            <option value="residential">Residential Household</option>
+                            <option value="commercial">Commercial / Office</option>
+                            <option value="ewaste">E-Waste & Electronics</option>
+                            <option value="construction">Construction Debris</option>
+                            <option value="organic">Organic / Compost</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Pickup Address / Zone</label>
+                    <input type="text" id="address" placeholder="Street name, landmark, or area" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Additional Notes (Optional)</label>
+                    <textarea id="notes" rows="3" placeholder="Estimated volume, gate instructions, or special items..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">Confirm Pickup Request</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-recycle"></i>
+                    <span>Eco<strong>Pulse</strong></span>
+                </a>
+                <p>Building cleaner cities and sustainable communities through smart waste recovery and zero-landfill innovation.</p>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Services</h4>
+                <a href="#services">Residential Collection</a>
+                <a href="#services">Commercial Solutions</a>
+                <a href="#services">E-Waste Recycling</a>
+                <a href="#services">Organic Composting</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="#impact">Sustainability Report</a>
+                <a href="#process">How It Works</a>
+                <a href="#pickup">Service Zones</a>
+                <a href="#pickup">Contact Support</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 EcoPulse Waste Solutions. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
